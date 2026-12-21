@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.3](https://github.com/Jmainguy/golang-workflows/compare/v2.1.2...v2.1.3) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh workflow dependencies ([0b4a114](https://github.com/Jmainguy/golang-workflows/commit/0b4a1144cb445f5646636d039564342a9f80810b))
+
 ## [2.1.2](https://github.com/Jmainguy/golang-workflows/compare/v2.1.1...v2.1.2) (2026-12-07)
 
 
